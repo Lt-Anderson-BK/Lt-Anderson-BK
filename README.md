@@ -21,10 +21,6 @@ Application web responsive (mobile, tablette, desktop) consommant l'API OCMovies
 avec modale de détails et filtrage dynamique par catégorie.
 - **Points forts :** JavaScript natif sans framework, CSS responsive avec Media Queries.
 - **Dépôt :** [Voir le code](https://github.com/Lt-Anderson-BK/projet-interface-stream.git)
-
-## Veille technique
-Je documente mes lectures, tutoriels et découvertes ici :
-
 <!--
 **Lt-Anderson-BK/Lt-Anderson-BK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
