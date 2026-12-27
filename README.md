@@ -20,11 +20,11 @@ de budget (500 €).
 Application web responsive (mobile, tablette, desktop) consommant l'API OCMovies
 avec modale de détails et filtrage dynamique par catégorie.
 - **Points forts :** JavaScript natif sans framework, CSS responsive avec Media Queries.
-- **Dépôt :** [Voir le code](https://github.com/VOTRE_PSEUDO/juststreamit)
+- **Dépôt :** [Voir le code](https://github.com/Lt-Anderson-BK/projet-interface-stream.git)
 
 ## Veille technique
 Je documente mes lectures, tutoriels et découvertes ici :
-[Accéder à ma veille technique](https://github.com/VOTRE_PSEUDO/veille-technique)
+[Accéder à ma veille technique]()
 <!--
 **Lt-Anderson-BK/Lt-Anderson-BK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
