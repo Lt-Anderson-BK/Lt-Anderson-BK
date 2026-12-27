@@ -24,7 +24,7 @@ avec modale de détails et filtrage dynamique par catégorie.
 
 ## Veille technique
 Je documente mes lectures, tutoriels et découvertes ici :
-[Accéder à ma veille technique]()
+
 <!--
 **Lt-Anderson-BK/Lt-Anderson-BK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
